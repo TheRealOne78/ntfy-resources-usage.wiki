@@ -1,0 +1,32 @@
+## Installing the app
+ntfy.sh is the app responsible for receiving the notifications.<br>
+You can get these apps by clicking the buttons below.<br>
+<a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy"><img src="https://ntfy.sh/static/img/badge-googleplay.png"></a> <a href="https://f-droid.org/en/packages/io.heckel.ntfy/"><img src="https://ntfy.sh/static/img/badge-fdroid.png"></a> <a href="https://apps.apple.com/us/app/ntfy/id1625396347"><img src="https://ntfy.sh/static/img/badge-appstore.png"></a>
+
+## ntfy.sh on web
+ntfy.sh is also available on web: [ntfy.sh/app](https://ntfy.sh/app)
+
+## Subscribing to a topic
+Topics are the places where notifications get sent.<br>
+To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic(it's recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:<br>
+![Example](https://imgur.com/a/8UAuoSx)
+
+## Running ntfy-resources-usage
+Before running, ntfy-resources-usage needs to be configured.<br>
+To see how to configure ntfy-resources-usage, check the [configuring](Configuring) wiki page.
+
+### Automatically
+If set up correctly, ntfy-resources-usage starts everytime the OS boots because of init service starters like Systemd or OpenRC.
+
+### Manually
+ntfy-resources-usage can also be run manually.
+Just execute `ntfy-resources-usage`. You can also add `&` at the end to still be able to run commands in the terminal, or append `setsid` to the begining of the program. Note that if you close the shell or terminal, ntfy-resources-usage will be killed.
+```bash
+# With child process ID
+foo$ ntfy-resources-usage &
+
+# With detached process ID
+foo$ setsid ntfy-resources-usage
+```
+
+If you have a command-like menu like `dmenu`, you can use that as well so you wouldn't bother with running a terminal. 
