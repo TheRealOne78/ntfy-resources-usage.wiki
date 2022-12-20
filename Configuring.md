@@ -1,7 +1,8 @@
 ## Locating ntfy-resources-usage
 The default path for ntfy-resources-usage configuration file is located in _/usr/bin/ntfy-resources-usage_.<br>
 If it does not exist there, try to [reinstall](Automatic-setup) ntfy-resources-usage or create a new config file manually with the [parameters](#Parameters) below.<br>
-Ultimately, you can also try to edit the script itself, which path is by default _/usr/bin/ntfy-resources-usage_. If not there, you can also locate it by executing `whereis ntfy-resources-usage`. **Note** that editing the script is not recommended and _/etc/ntfy-resources-usage/ntfy-resources-usage.conf_ will overwrite the parameters.
+Ultimately, you can also try to edit the script itself, which path is by default _/usr/bin/ntfy-resources-usage_. If not there, you can also locate it by executing `whereis ntfy-resources-usage`.<br>
+**Note** that editing the script is not recommended and _/etc/ntfy-resources-usage/ntfy-resources-usage.conf_ will overwrite the parameters.
 
 Editing requires root access, which can be achieved by appending `sudo` or `doas` at the start of the editing command or logging as root.
 
