@@ -20,7 +20,7 @@ If set up correctly, ntfy-resources-usage starts everytime the OS boots because 
 
 ### Manually
 ntfy-resources-usage can also be run manually.
-Just execute `ntfy-resources-usage`. You can also add `&` at the end to still be able to run commands in the terminal, or append `setsid` to the begining of the program. Note that if you close the shell or terminal, ntfy-resources-usage will be killed.
+Just execute `ntfy-resources-usage`. You can also add `&` at the end to still be able to run commands in the terminal, or append `setsid` to the begining of the program. Note that if you close the shell or terminal, ntfy-resources-usage will be killed when not using setsid.
 ```bash
 # With child process ID
 foo$ ntfy-resources-usage &
