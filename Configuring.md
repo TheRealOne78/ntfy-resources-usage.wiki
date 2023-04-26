@@ -14,7 +14,7 @@ DEVICE_NAME="DEVICE"
 ```
 
 ### NTFY_TOPIC
-NTFY_TOPIC is a variable containing the URI to the ntfy server. By default it comes with the official server domain, with not topic. Putting a topic is required to send notifications. See how to create a topic in the [usage](Usage) page.
+NTFY_TOPIC is a variable containing the URI to the ntfy server. By default, it comes with the official server domain, with no topic. Putting a topic is required to send notifications. See how to create a topic in the [usage](Usage) page.
 ```bash
 NTFY_TOPIC="ntfy.sh/notification_topic"
 ```
