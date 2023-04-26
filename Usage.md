@@ -7,9 +7,11 @@ You can get these apps by clicking the buttons below.<br>
 ntfy.sh is also available on web: [ntfy.sh/app](https://ntfy.sh/app)
 
 ## Subscribing to a topic
-Topics are the places where notifications get sent.<br>
-To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic(it's recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:<br>
-![Example](https://imgur.com/a/8UAuoSx)
+Topics are the places where notifications get sent.
+
+To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic(it's recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:
+
+![Example](https://i.imgur.com/lv6ra4X.png)
 
 ## Running ntfy-resources-usage
 Before running, ntfy-resources-usage needs to be configured.<br>
