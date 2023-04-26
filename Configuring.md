@@ -68,9 +68,14 @@ MIN_DISK_RATIO="20"
 ```
 
 ### DELAY_TIME
-DELAY_TIME is a variable containing the delay time between resources checks. A higher value means a higher wait time between checks and if too high, the plugin may not report at a convenient time. A lower time means a lower wait time between checks and if too low, the plugin may report too much notifications, leading to ping spam and server abuse.<br>
-The time is calculated in seconds, but with the power of math, typing only the minutes can be easily approached.<br>
-Either your choice, don't forget to comment and uncomment the necessary variables or else you may end up rewriting unwanted values to the variables. Comments are lines starting with '#'. Removing the '#' is considered uncommenting.
+DELAY_TIME is a variable containing the delay time between resources checks.
+
+A higher value means a higher wait time between checks and if too high, the plugin may not report at a convenient time.<br>
+A lower time means a lower wait time between checks and if too low, the plugin may report too much notifications, leading to ping spam and server abuse.
+
+The time is calculated in seconds, but with the power of math, typing only the minutes can be easily approached.
+
+Whatever your choice, don't forget to comment and uncomment the necessary variables, or you may end up rewriting unwanted values to the variables. Comments are lines starting with '#'. Removing the '#' will uncomment the line.
 ```bash
 DELAY_TIME="$((5 * 60))" # for minutes
 ##  minutes----^   ^---1 minute in seconds #
@@ -81,7 +86,8 @@ DELAY_TIME="$((5 * 60))" # for minutes
 ```
 
 ### DEBUG
-DEBUG is a variable containing a true/false boolean for whether to print debug info or not.<br>
+DEBUG is a variable containing a true/false boolean for whether to print debug info or not.
+
 By default it comes commented. If you want to print debug info, uncomment by removing the '#' before 'DEBUG'
 ```bash
 DEBUG="true"
