@@ -9,7 +9,7 @@ ntfy.sh is also available on web: [ntfy.sh/app](https://ntfy.sh/app)
 ## Subscribing to a topic
 Topics are the places where notifications get sent.
 
-To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic(it's recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:
+To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic (it is recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:
 
 ![Example](https://i.imgur.com/lv6ra4X.png)
 
