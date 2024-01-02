@@ -1,15 +1,20 @@
 ## Installing the app
 ntfy.sh is the app responsible for receiving the notifications.<br>
 You can get these apps by clicking the buttons below.<br>
-<a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy"><img src="https://ntfy.sh/static/img/badge-googleplay.png"></a> <a href="https://f-droid.org/en/packages/io.heckel.ntfy/"><img src="https://ntfy.sh/static/img/badge-fdroid.png"></a> <a href="https://apps.apple.com/us/app/ntfy/id1625396347"><img src="https://ntfy.sh/static/img/badge-appstore.png"></a>
+<a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy"><img src="https://upload.wikimedia.org/wikipedia/commons/archive/7/78/20220907104001!Google_Play_Store_badge_EN.svg" width="153px" height="auto"></a> <a href="https://f-droid.org/en/packages/io.heckel.ntfy/"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Get_it_on_F-Droid_(material_design).svg" width="153px" height="auto"></a> <a href="https://apps.apple.com/us/app/ntfy/id1625396347"><img src="https://upload.wikimedia.org/wikipedia/commons/archive/3/3c/20170219160110!Download_on_the_App_Store_Badge.svg" width="153px" height="auto"></a>
+<!-- Get It On Google Play - https://upload.wikimedia.org/wikipedia/commons/archive/7/78/20220907104001!Google_Play_Store_badge_EN.svg -->
+<!-- Get It On F-Droid - https://upload.wikimedia.org/wikipedia/commons/archive/3/3c/20170219160110%21Download_on_the_App_Store_Badge.svg -->
+<!-- Download on the App Store - https://upload.wikimedia.org/wikipedia/commons/archive/3/3c/20170219160110!Download_on_the_App_Store_Badge.svg -->
 
 ## ntfy.sh on web
 ntfy.sh is also available on web: [ntfy.sh/app](https://ntfy.sh/app)
 
 ## Subscribing to a topic
-Topics are the places where notifications get sent.<br>
-To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic(it's recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:<br>
-![Example](https://imgur.com/a/8UAuoSx)
+Topics are the places where notifications get sent.
+
+To subscribe to a topic, click on "Subscribe to Topic" or the '+' sign, type a name of your topic (it is recommended to use a long random string for privacy reasons) and click the "SUBSCRIBE" button:
+
+![Example](https://i.imgur.com/lv6ra4X.png)
 
 ## Running ntfy-resources-usage
 Before running, ntfy-resources-usage needs to be configured.<br>

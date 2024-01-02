@@ -45,6 +45,7 @@ DELAY_TIME is a variable containing the delay time between resources checks. A h
 The time is calculated in seconds, but with the power of math, typing only the minutes can be easily approached.<br>
 Either your choice, don't forget to comment and uncomment the necessary variables or else you may end up rewriting unwanted values to the variables. Comments are lines starting with '#'. Removing the '#' is considered uncommenting.
 ```sh
+=======
 DELAY_TIME="$((5 * 60))" # for minutes
 ##  minutes----^   ^---1 minute in seconds #
 ##  5 times 60 equals 300
@@ -54,7 +55,8 @@ DELAY_TIME="$((5 * 60))" # for minutes
 ```
 
 ### DEBUG
-DEBUG is a variable containing a true/false boolean for whether to print debug info or not.<br>
+DEBUG is a variable containing a true/false boolean for whether to print debug info or not.
+
 By default it comes commented. If you want to print debug info, uncomment by removing the '#' before 'DEBUG'
 ```sh
 DEBUG="true"
