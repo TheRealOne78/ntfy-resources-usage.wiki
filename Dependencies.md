@@ -22,6 +22,6 @@ The dependencies ntfy-resources-usage needs for executing are the following:
 * gmake     (for BSD based systems)
 * curl
 
-**NOTE**: From system to system, the packages may have different name!
+**NOTE**: Different systems may have different package names!
 
 The next step would be to [install](Installing) ntfy-resources-usage.

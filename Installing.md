@@ -1,11 +1,16 @@
 ### Installing with `make`
 Installing with `make` is easy as pie, the only command needed is the following:
-```bash
+```sh
 root# make install
 ```
 
+To install the configuration files, use the following command:
+```sh
+root# make install_config
+```
+
 You also have to make sure you install an init service, or else you'll have to start ntfy-resources-usage manually each time you start you boot your computer.
-```bash
+```sh
 # For Systemd users
 root# make install_systemd
 

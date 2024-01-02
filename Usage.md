@@ -28,5 +28,6 @@ foo$ ntfy-resources-usage &
 # With detached process ID
 foo$ setsid ntfy-resources-usage
 ```
+*Note: v1.0.2 added auth files. If you use an auth file, it's recommended to set the auth file's read permissions to be available only for the root user and run ntfy-resources-usage as root. For that, you're better off using an init system*
 
 If you have a command-like menu like `dmenu`, you can use that as well so you wouldn't bother with running a terminal. 
