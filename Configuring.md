@@ -21,7 +21,7 @@ NTFY_TOPIC="ntfy.sh/notification_topic"
 ```
 
 ### NTFY_AUTH_FILE
-NTFY_AUTH_FILE is a variable containing the auth file path. This file should just a username and a password in the `username:password` form. Notice the colon that separates the username and the password. It's very important to note that you should never put a colon in the username, or else everything after the colon will be treated as the password.<br>
+NTFY_AUTH_FILE is a variable containing the auth file path. This file should have just a username and a password in the `username:password` form. Notice the colon that separates the username and the password. It's very important to note that you should never put a colon in the username, or else everything after the colon will be treated as the password.<br>
 It's also very recommended to set the permissions of this file to be only read by the root user (600), otherwise you might risk exposing your credentials to other users.<br>
 By default it comes commented. If you need/want use user authentication for ntfy, remove the '#' character, create a new file with 600 permissions for root, type the username and password in the `username:password` form and set the path of the new auth file in NTFY_AUTH_FILE.
 ```sh
